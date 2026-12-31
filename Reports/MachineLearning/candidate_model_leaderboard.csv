@@ -1,0 +1,8 @@
+Model,ROC-AUC
+Random Forest,0.8458995901203371
+Tuned Logistic Regression,0.8455052402426929
+Logistic Regression,0.8454915576597447
+Tuned Random Forest,0.8453744332063031
+Balanced Logistic Regression,0.8452339310434939
+Tuned Decision Tree,0.830218457719412
+Decision Tree,0.8224600185196941

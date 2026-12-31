@@ -1,0 +1,5 @@
+demographic_segment,total_customers,churned_customers,churn_rate,avg_tenure,monthly_revenue_lost
+Neither Partner nor Dependents,3280,1123,34.24,23.3,80705.65
+Partner Only,1653,420,25.41,42.71,34670.85
+Dependents Only,361,77,21.33,23.85,5035.5
+Partner and Dependents,1749,249,14.24,41.36,18718.85

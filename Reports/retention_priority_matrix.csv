@@ -1,0 +1,5 @@
+priority_category,Low Value,Medium Value,High Value,Premium Value
+Critical Priority,13,94,398,50
+High Priority,84,302,433,121
+Medium Priority,350,304,360,311
+Low Priority,1096,614,475,169

@@ -1,0 +1,8 @@
+tenure_group,tenure_group_sort,total_customers,churned_customers,churn_rate,monthly_revenue_lost,non_churned_customers,churn_contribution
+0 Months,0,11,0,0.0,0.0,11,0.0
+1-12 Months,1,2175,1037,47.68,68954.25,1138,55.48
+13-24 Months,2,1024,294,28.71,23081.65,730,15.73
+25-36 Months,3,832,180,21.63,15167.95,652,9.63
+37-48 Months,4,762,145,19.03,12294.55,617,7.76
+49-60 Months,5,832,120,14.42,10581.9,712,6.42
+61-72 Months,6,1407,93,6.61,9050.55,1314,4.98

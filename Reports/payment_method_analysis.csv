@@ -1,0 +1,5 @@
+PaymentMethod,total_customers,churned_customers,churn_rate,avg_tenure,monthly_revenue_lost
+Electronic check,2365,1071,45.29,25.17,84288.75
+Mailed check,1612,308,19.11,21.83,16803.6
+Bank transfer (automatic),1544,258,16.71,43.66,20091.9
+Credit card (automatic),1522,232,15.24,43.27,17946.6

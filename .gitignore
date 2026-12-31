@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Python environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Credentials
+credentials.json
+secrets.json
+config_local.py
+
+# Customer-level datasets
+Dataset/Raw/
+Dataset/Cleaned/
+Dataset/Predictions/
+
+# Generated machine learning models
+MachineLearning/Models/
+*.joblib
+*.pkl
+
+# Customer-level reports pending review
+Reports/revenue_loss_pareto.csv
+Reports/historical_customer_value.csv
+Reports/customer_lifecycle.csv
+
+# Power BI files pending data-sharing review
+*.pbix
+*.pbit
+
+# Temporary files
+project_structure.txt
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/

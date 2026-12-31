@@ -1,0 +1,5 @@
+priority_category,total_customers,churned_customers,churn_rate,avg_tenure,monthly_revenue_lost
+Critical Priority,1545,990,64.08,12.23,79217.15
+High Priority,1455,515,35.4,25.27,37326.05
+Medium Priority,1590,265,16.67,34.96,16243.4
+Low Priority,2453,99,4.04,47.59,6344.25

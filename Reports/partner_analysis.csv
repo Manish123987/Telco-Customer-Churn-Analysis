@@ -1,0 +1,3 @@
+Partner,total_customers,churned_customers,churn_rate,avg_tenure,monthly_revenue_lost
+No,3641,1200,32.96,23.36,85741.15
+Yes,3402,669,19.66,42.02,53389.7

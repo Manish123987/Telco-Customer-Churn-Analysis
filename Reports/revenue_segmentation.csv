@@ -1,0 +1,5 @@
+revenue_segment,total_customers,churned_customers,churn_rate,avg_monthly_charges,monthly_subscription_value,monthly_revenue_lost
+Low Value,1731,188,10.86,22.0,38077.15,4423.05
+Medium Value,1721,407,23.65,54.72,94177.15,21726.8
+High Value,2683,1017,37.91,84.63,227049.6,86016.9
+Premium Value,908,257,28.3,106.62,96812.7,26964.1
